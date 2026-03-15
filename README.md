@@ -1,4 +1,4 @@
-Got it 👍 Rimza. Since you are using **`qwen mcp add` commands**, the README should show the **correct CLI commands instead of manual JSON editing**. Here is a **clean, detailed README.md** that matches exactly what you did.
+**`qwen and claude mcp server**,
 
 ---
 
